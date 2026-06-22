@@ -1,0 +1,39 @@
+# agent-skills
+
+A personal collection of [Claude Agent Skills](https://www.anthropic.com/news/agent-skills) for development workflows. Each skill lives in its own top-level directory and is self-contained.
+
+## Skills
+
+| Skill | Description |
+|---|---|
+| [`flower-framework`](./flower-framework) | Building federated learning systems with [Flower (flwr)](https://flower.ai) — ClientApp/ServerApp, strategies, simulation, differential privacy, federated evaluation. |
+
+## Structure
+
+Each skill directory follows the same layout:
+
+```
+<skill-name>/
+├── SKILL.md            # Main skill, loaded into context on trigger
+├── references/         # Optional deep-dive docs, loaded only when needed
+└── README.md           # Skill-specific docs: triggers, install, sources, license
+```
+
+## Installation
+
+Each skill is packaged separately. See the skill's own README for install steps — generally:
+
+1. Go to **Settings → Skills** in Claude.ai (or your Claude Code project settings)
+2. Install the `.skill` file or point at the skill directory
+3. The skill activates automatically based on its triggers
+
+## Adding a new skill
+
+1. Create a new top-level directory named after the skill.
+2. Add a `SKILL.md` (kept concise, ideally under 500 lines) plus any `references/` files for material that should only load on demand.
+3. Add a skill-level `README.md` documenting what it covers, its triggers, install steps, and license.
+4. Add a row to the table above.
+
+## License
+
+Licensing is set per-skill in each skill's own README. Unless stated otherwise, skills in this repo are released under the MIT License.
