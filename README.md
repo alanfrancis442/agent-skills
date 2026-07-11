@@ -7,6 +7,7 @@ A personal collection of [Claude Agent Skills](https://www.anthropic.com/news/ag
 | Skill | Description |
 |---|---|
 | [`flower-framework`](./flower-framework) | Building federated learning systems with [Flower (flwr)](https://flower.ai) — ClientApp/ServerApp, strategies, simulation, differential privacy, federated evaluation. |
+| [`webgl-dom-text`](./webgl-dom-text) | DOM-synced, SEO-friendly WebGPU/WebGL text (MSDF) with IntersectionObserver scroll reveals and pluggable TSL shader transitions — vanilla, Vue 3, or Nuxt. |
 
 ## Structure
 
@@ -16,6 +17,7 @@ Each skill directory follows the same layout:
 <skill-name>/
 ├── SKILL.md            # Main skill, loaded into context on trigger
 ├── references/         # Optional deep-dive docs, loaded only when needed
+├── assets/             # Optional templates/files the skill copies into a project
 └── README.md           # Skill-specific docs: triggers, install, sources, license
 ```
 
