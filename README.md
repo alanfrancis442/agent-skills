@@ -26,7 +26,21 @@ Each skill directory follows the same layout:
 
 ## Installation
 
-Each skill is packaged separately. See the skill's own README for install steps — generally:
+Install any skill directly from this repo with [`skills`](https://www.npmjs.com/package/skills):
+
+```bash
+npx skills add https://github.com/alanfrancis442/agent-skills --skill <skill-name>
+```
+
+| Skill | Install command |
+|---|---|
+| `flower-framework` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill flower-framework` |
+| `webgl-dom-text` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill webgl-dom-text` |
+| `webgpu-particle-effects` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill webgpu-particle-effects` |
+| `sprite-particle-rendering` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill sprite-particle-rendering` |
+| `discord-markdown-formatting` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill discord-markdown-formatting` |
+
+Alternatively, install manually via Claude.ai or Claude Code:
 
 1. Go to **Settings → Skills** in Claude.ai (or your Claude Code project settings)
 2. Install the `.skill` file or point at the skill directory

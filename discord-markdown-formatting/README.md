@@ -21,6 +21,12 @@ Rather than prompting the model to "try to write Discord-friendly markdown" (inc
 
 ## Install
 
+```bash
+npx skills add https://github.com/alanfrancis442/agent-skills --skill discord-markdown-formatting
+```
+
+Or manually:
+
 1. Go to **Settings → Skills** in Claude.ai (or your Claude Code project settings).
 2. Install this skill directory (or the packaged `.skill` file).
 3. It activates automatically when a matching request is made.

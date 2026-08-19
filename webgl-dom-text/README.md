@@ -31,6 +31,12 @@ Works with vanilla HTML/CSS/JS, Vue 3 (Vite), and Nuxt projects.
 
 ## Install
 
+```bash
+npx skills add https://github.com/alanfrancis442/agent-skills --skill webgl-dom-text
+```
+
+Or manually:
+
 1. Go to **Settings → Skills** in Claude.ai (or your Claude Code project settings).
 2. Install this skill directory (or the packaged `.skill` file).
 3. It activates automatically when a matching request is made in a project with (or getting) a Three.js scene.
