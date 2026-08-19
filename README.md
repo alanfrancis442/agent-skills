@@ -10,6 +10,7 @@ A personal collection of [Claude Agent Skills](https://www.anthropic.com/news/ag
 | [`webgl-dom-text`](./webgl-dom-text) | DOM-synced, SEO-friendly WebGPU/WebGL text (MSDF) with IntersectionObserver scroll reveals and pluggable TSL shader transitions — vanilla, Vue 3, or Nuxt. |
 | [`webgpu-particle-effects`](./webgpu-particle-effects) | Standalone guide for Three.js WebGPURenderer, TSL compute shaders, and high-count GPU particle effects — setup, WGSL/GLSL dual-backend shaders, post-processing, WebGL-to-WebGPU migration, performance budgets. |
 | [`sprite-particle-rendering`](./sprite-particle-rendering) | Renders high-count GPU particles as camera-facing billboard sprites with fake sphere lighting, directional shadow maps (PCF), and velocity MRT motion blur in Three.js WebGPU/TSL. |
+| [`discord-markdown-formatting`](./discord-markdown-formatting) | Rewrites Markdown that breaks in Discord — tables, deep headers, horizontal rules, GFM checkboxes — via a deterministic post-processing pass, plus message-length chunking. |
 
 ## Structure
 
