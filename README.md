@@ -11,6 +11,7 @@ A personal collection of [Claude Agent Skills](https://www.anthropic.com/news/ag
 | [`webgpu-particle-effects`](./webgpu-particle-effects) | Standalone guide for Three.js WebGPURenderer, TSL compute shaders, and high-count GPU particle effects — setup, WGSL/GLSL dual-backend shaders, post-processing, WebGL-to-WebGPU migration, performance budgets. |
 | [`sprite-particle-rendering`](./sprite-particle-rendering) | Renders high-count GPU particles as camera-facing billboard sprites with fake sphere lighting, directional shadow maps (PCF), and velocity MRT motion blur in Three.js WebGPU/TSL. |
 | [`discord-markdown-formatting`](./discord-markdown-formatting) | Rewrites Markdown that breaks in Discord — tables, deep headers, horizontal rules, GFM checkboxes — via a deterministic post-processing pass, plus message-length chunking. |
+| [`research-swarm`](./research-swarm) | Multi-agent research protocol (ML, AI, math, anything) for Claude Code, Codex and Antigravity CLI via Herdr — Project Head, scientist/verifier pairs, partial-access wiki, decision log, T4/L4 compute policy, and HTML review artifacts. Sets up a project with only the 21 skills it needs. |
 
 ## Structure
 
@@ -39,6 +40,7 @@ npx skills add https://github.com/alanfrancis442/agent-skills --skill <skill-nam
 | `webgpu-particle-effects` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill webgpu-particle-effects` |
 | `sprite-particle-rendering` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill sprite-particle-rendering` |
 | `discord-markdown-formatting` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill discord-markdown-formatting` |
+| `research-swarm` | `npx skills add https://github.com/alanfrancis442/agent-skills --skill research-swarm` |
 
 Alternatively, install manually via Claude.ai or Claude Code:
 
